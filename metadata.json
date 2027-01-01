@@ -1,0 +1,6 @@
+{
+  "name": "ایتا او‌اس",
+  "description": "مینی‌اپ همه‌کاره ایتا با رابط کاربری الهام‌گرفته از iOS شامل بازی جاسوس آنلاین با چت و ویس زنده، بازی‌های آرکید، هواشناسی، بازار ارز، موزیک و انیمه.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
